@@ -8,9 +8,9 @@ author1:
   # Used at the bottom of each page and at the top of the `about` layout
   # Markdown enabled, can use multiple paragraphs (enabled by `|`)
   about:             |
-    I am a fourth-year Ph.D. student in [Mathematics](https://math.berkeley.edu/) at UC Berkeley, advised by Prof. [Venkatesan Guruswami](https://people.eecs.berkeley.edu/~venkatg/). Previously, I graduated from [Stanford University](http://stanford.edu) with a Bachelor's degree in Mathematics with honors and a concurrent Master's degree in Computer Science (AI track).
+    I earned my Ph.D. in [Mathematics](https://math.berkeley.edu/) at UC Berkeley in 2026, advised by Prof. [Venkatesan Guruswami](https://people.eecs.berkeley.edu/~venkatg/). Previously, I graduated from [Stanford University](https://stanford.edu/) in 2022 with a Bachelor's degree in Mathematics with honors and a concurrent Master's degree in Computer Science (AI track).
 
-    My research interests lie broadly in **Error-Correcting Codes, Automated Theorem Proving, and Machine Learning**.
+    My research interests lie broadly in **Error-Correcting Codes, High-dimensional Geometry, Automated Theorem Proving, and Machine Learning**.
 
   # This photo will be used in the about section
   # picture:

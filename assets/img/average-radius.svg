@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 300" width="360" height="300" role="img" aria-labelledby="title desc">
+<title id="title">Average radius in Hamming space</title><desc id="desc">The binary linear code (a,a,a,a,b,c) with center 100000. The eight radial lengths are Hamming distances 1, 2, 2, 3, 3, 4, 4, 5. The dashed circle marks their mean, 3. Angles are illustrative.</desc>
+<circle cx="180.00" cy="150.00" r="81.00" fill="#edf5fb" stroke="none" stroke-width="1" />
+<circle cx="180.00" cy="150.00" r="27.00" fill="none" stroke="#cedcea" stroke-width="1.3" />
+<circle cx="180.00" cy="150.00" r="54.00" fill="none" stroke="#cedcea" stroke-width="1.3" />
+<circle cx="180.00" cy="150.00" r="108.00" fill="none" stroke="#cedcea" stroke-width="1.3" />
+<circle cx="180.00" cy="150.00" r="135.00" fill="none" stroke="#cedcea" stroke-width="1.3" />
+<circle cx="180.00" cy="150.00" r="81.00" fill="none" stroke="#dc5d23" stroke-width="3.2" stroke-dasharray="6 6"/>
+<path d="M180 150 L302.35 92.95" fill="none" stroke="#225eb5" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="302.35" cy="92.95" r="8.00" fill="#225eb5" stroke="white" stroke-width="2.3" />
+<path d="M180 150 L116.52 62.63" fill="none" stroke="#225eb5" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="116.52" cy="62.63" r="8.00" fill="#225eb5" stroke="white" stroke-width="2.3" />
+<path d="M180 150 L237.23 241.59" fill="none" stroke="#225eb5" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="237.23" cy="241.59" r="8.00" fill="#225eb5" stroke="white" stroke-width="2.3" />
+<path d="M180 150 L259.23 166.84" fill="none" stroke="#225eb5" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="259.23" cy="166.84" r="8.00" fill="#225eb5" stroke="white" stroke-width="2.3" />
+<path d="M180 150 L102.96 175.03" fill="none" stroke="#225eb5" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="102.96" cy="175.03" r="8.00" fill="#225eb5" stroke="white" stroke-width="2.3" />
+<path d="M180 150 L159.77 200.07" fill="none" stroke="#225eb5" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="159.77" cy="200.07" r="8.00" fill="#225eb5" stroke="white" stroke-width="2.3" />
+<path d="M180 150 L196.69 98.64" fill="none" stroke="#225eb5" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="196.69" cy="98.64" r="8.00" fill="#225eb5" stroke="white" stroke-width="2.3" />
+<path d="M180 150 L154.79 140.32" fill="none" stroke="#225eb5" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="154.79" cy="140.32" r="8.00" fill="#225eb5" stroke="white" stroke-width="2.3" />
+<circle cx="180.00" cy="150.00" r="9.50" fill="#183653" stroke="white" stroke-width="2.2" />
+<circle cx="180.00" cy="150.00" r="3.00" fill="white" stroke="none" stroke-width="1" />
+</svg>

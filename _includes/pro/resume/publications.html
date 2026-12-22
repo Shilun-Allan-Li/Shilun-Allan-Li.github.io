@@ -1,9 +1,9 @@
-{% assign pubs = site.data.publications %}
+{% assign pubs = site.data.publications | where: "selected", true %}
 {% if pubs.size > 0 %}
 <section>
   <div class="npb">
   <h2 id="publications" class="h3 hr-bottom">
-    {{ strings.resume.publications | default:"Publications" }}
+    Selected Publications
     <span class="symbol {{ icons.publications | default:'icon-book' }}"></span>
   </h2>
   {% for pub in pubs %}
@@ -24,5 +24,9 @@
   </section>
   {% if forloop.first %}</div>{% endif %}
   {% endfor %}
+  {% assign shared_credit = pubs | where: "equal_contribution", true %}
+  {% if shared_credit.size > 0 %}
+  <p class="faded"><small>* Equal contribution. Authors listed alphabetically.</small></p>
+  {% endif %}
 </section>
 {% endif %}

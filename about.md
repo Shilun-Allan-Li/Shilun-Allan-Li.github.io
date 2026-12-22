@@ -9,3 +9,6 @@ order: 1
 
 <!--author-->
 
+## Selected Publications
+
+{% include publications-list.html selected=true %}

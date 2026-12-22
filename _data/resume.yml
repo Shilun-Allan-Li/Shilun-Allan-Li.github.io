@@ -1,12 +1,10 @@
 basics:
   name: "Shilun (Allan) Li"
-  label: "PhD Student"
+  label: "Ph.D. in Mathematics"
   email: "allanli836@gmail.com"
   website: "https://shilun-allan-li.github.io/"
   summary: >
-    I am a fourth-year Ph.D. student in Mathematics at UC Berkeley, advised by Prof. Venkatesan Guruswami.
-    Previously, I graduated from Stanford University with a Bachelor's degree in Mathematics with honors
-    and a concurrent Master's degree in Computer Science (AI track).
+    I earned my Ph.D. in [Mathematics](https://math.berkeley.edu/) at UC Berkeley in 2026, advised by Prof. [Venkatesan Guruswami](https://people.eecs.berkeley.edu/~venkatg/). Previously, I graduated from [Stanford University](https://stanford.edu/) in 2022 with a Bachelor's degree in Mathematics with honors and a concurrent Master's degree in Computer Science (AI track).
     My research interests lie broadly in Error-Correcting Codes, Complexity Theory, Automated Theorem Proving, and Machine Learning.
   profiles:
     - network: "Google Scholar"
@@ -22,7 +20,6 @@ education:
     studyType: "Ph.D."
     startDate: "2022-08-01"
     endDate: "2026-12-01"
-    date_note: "expected"
     gpa: "4.0/4.0"
     courses:
       - "Advised by [Venkatesan Guruswami](https://people.eecs.berkeley.edu/~venkatg/)"

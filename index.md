@@ -9,7 +9,7 @@ sidebar: true
 
 ## Selected Publications
 
-{% include publications-list.html %}
+{% include publications-list.html selected=true %}
 
 ## Experience
 
